@@ -12,8 +12,8 @@ All of the coding projects that were made for the course Algorithms and Programm
         <sub><b>Daffa (Dapzzzzzz)</b></sub>
       </td>
       <td align="center">
-        <a href="LINK_TO_PROFILE">
-          <img src="https://github.com/identicons/izhar.png" width="100px;" alt=""/><br />
+        <a href="https://github.com/dqhhzhrri">
+          <img src="https://avatars.githubusercontent.com/u/217596540?v=4" width="100px;" alt=""/><br />
         </a>
         <sub><b>Izhar</b></sub>
       </td>
